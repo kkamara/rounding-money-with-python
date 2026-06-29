@@ -1,6 +1,6 @@
 # rounding-money-with-python
 
-(14-Jun-2026) This repo demonstrates Bankers' Rounding (half-to-even) for monetary values in Python. The strategy is available out of the box via the Python API, making it a suitable choice for financial calculations where rounding bias must be minimised.
+(14-Jun-2026) This repo demonstrates commercial rounding (round half up) for monetary values in Python. The strategy is available out of the box via the Python API, making it suitable for financial workflows, like in e-commerce, that require commercial rounding rules.
 
 * [Installation](#installation)
 
@@ -21,7 +21,7 @@ Make sure you have [Docker Compose](https://docs.docker.com/compose/install/) in
 ```bash
 python -m venv env
 source env/bin/activate
-python -m pip install -r requirements.txt
+pip install -r requirements.txt
 ```
 
 ## Usage

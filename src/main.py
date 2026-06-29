@@ -1,5 +1,5 @@
 import argparse
-from decimal import Decimal, ROUND_HALF_EVEN
+from decimal import Decimal, ROUND_HALF_UP
 
 
 def parse_args():
@@ -16,10 +16,9 @@ def run():
     value = Decimal("2.685")
 
     # Use '0.01' to specify rounding to two decimal places
-    result = value.quantize(Decimal("0.01"), rounding=ROUND_HALF_EVEN)
+    result = value.quantize(Decimal("0.01"), rounding=ROUND_HALF_UP)
 
-    print(result)  # Output: 2.68 (Correct banker's rounding)
-
+    print(result) # Output: 2.69 (Correct rounding)
 
 if __name__ == "__main__":
     run()
